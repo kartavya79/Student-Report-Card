@@ -1,16 +1,70 @@
-# React + Vite
+# Student Report Card
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a simple React application for managing student marks. It allows users to add students, view their score, check pass/fail status, and update marks from the table.
 
-Currently, two official plugins are available:
+## Output
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![Student Report Card Output](screenshots/student-report-card-output.png)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Add a student name and score.
+- Display total students, passed students, and average score.
+- Show student records in a clean table layout.
+- Update student scores.
+- Automatically show pass or fail status based on the score.
+- Responsive design for desktop and mobile screens.
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- JavaScript
+- CSS
+
+## Passing Criteria
+
+A student is marked as:
+
+- `Pass` if the score is 40 or above.
+- `Fail` if the score is below 40.
+
+## How to Run
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Build the project:
+
+```bash
+npm run build
+```
+
+## Project Structure
+
+```text
+student-report-card/
+|-- screenshots/
+|   `-- student-report-card-output.png
+|-- src/
+|   |-- components/
+|   |   |-- AddStudentForm.jsx
+|   |   |-- Header.jsx
+|   |   |-- StudentRow.jsx
+|   |   `-- StudentTable.jsx
+|   |-- App.css
+|   |-- App.jsx
+|   |-- index.css
+|   `-- main.jsx
+|-- package.json
+`-- README.md
+```
